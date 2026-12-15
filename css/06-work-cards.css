@@ -1,0 +1,2 @@
+/* Work cards: the picture follows "focus" from data/projects.js. (All cards are 4:5, set in css/05-project-panel.css) */
+.wc .shot img.cover{object-fit:cover!important;object-position:var(--focus,50% 50%)!important}

@@ -1,0 +1,1 @@
+addEventListener('pointermove',e=>{const w=document.getElementById('work');w.style.setProperty('--gx',(e.clientX/innerWidth-.5)*28+'px');w.style.setProperty('--gy',(e.clientY/innerHeight-.5)*28+'px')});

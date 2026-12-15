@@ -1,0 +1,32 @@
+/* designer line colours, filled in by the intro's colour picker */
+.hero .sub em,.hero .sub b{transition:color .35s}
+.hero .sub em{color:#ed57d9}.hero .sub b{color:#03dbf4}
+html.hdx .hero .sub:not(.pk1) em,html.hdx .hero .sub:not(.pk2) b{color:#E9ECF0}
+#hdx .hxp .drop{display:none;position:absolute;left:-2px;top:-20px}
+#hdx .hxp.pick>svg:not(.drop){display:none}
+#hdx .hxp.pick .drop{display:block}
+#hdx .hxp.pick span{left:24px;top:2px}
+/* hero intro: the same pointer designs the navbar + hero, then steps aside */
+html.hdx nav.nv:not(.hx-in),html.hdx .nv .sig:not(.hx-in),html.hdx .nv .nl li:not(.hx-in),
+html.hdx .hero .mk:not(.hx-in),html.hdx .hero .fig:not(.hx-in),html.hdx .hero .hi:not(.hx-in),html.hdx .hero .sub:not(.hx-in),html.hdx .hero .name:not(.hx-in),html.hdx .hero .des:not(.hx-in),
+html.hdx .hero #gl,html.hdx .hero #bw,html.hdx .hero .hi .hand:not(.hx-in){visibility:hidden}
+/* split letters stay inline inside the signature */
+.sig span span.hc{display:inline;font:inherit;letter-spacing:inherit;animation:none;transition:none}
+html.hdx .hc:not(.v),html.hdx .name .ch:not(.v){visibility:hidden}
+#hdx{position:fixed;inset:0;z-index:80;pointer-events:none;overflow:hidden;transition:opacity .35s}
+#hdx .hxf{position:absolute;left:0;top:0;box-sizing:border-box;border:1px solid #2447ff;opacity:0;transition:opacity .12s;will-change:transform,width,height}
+#hdx .hxf b{position:absolute;width:7px;height:7px;box-sizing:border-box;background:#fff;border:1px solid #2447ff}
+#hdx .hxf .tl{left:-4px;top:-4px}#hdx .hxf .tr{right:-4px;top:-4px}#hdx .hxf .bl{left:-4px;bottom:-4px}#hdx .hxf .br{right:-4px;bottom:-4px}
+#hdx .hxf em{position:absolute;left:50%;top:100%;margin-top:9px;transform:translateX(-50%);font:600 10px/1 var(--mono,ui-monospace,monospace);font-style:normal;letter-spacing:0;color:#fff;background:#2447ff;padding:4px 6px;white-space:nowrap;border-radius:3px!important}
+#hdx .hxc{position:absolute;left:0;top:0;width:2px;height:20px;background:#2447ff;box-shadow:0 0 8px #2447ff;opacity:0}
+#hdx .hxp{position:absolute;left:0;top:0;opacity:0;transition:opacity .25s;will-change:transform}
+#hdx .hxp svg{display:block;filter:drop-shadow(0 2px 6px rgba(0,0,0,.5))}
+#hdx .hxp span{position:absolute;left:13px;top:17px;font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:0;color:#fff;background:#2447ff;padding:5px 8px;white-space:nowrap;border-radius:3px!important;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+#hdx .hxp .pensv{display:none;position:absolute;left:-3px;top:-21px}
+#hdx .hxp.penm>svg:not(.pensv){display:none}
+#hdx .hxp.penm .pensv{display:block}
+#hdx .hxt{position:absolute;left:0;top:0;display:flex;gap:3px;padding:5px;background:#16171b;border:1px solid rgba(255,255,255,.16);border-radius:12px;box-shadow:0 8px 26px rgba(0,0,0,.6);opacity:0;transform-origin:0 0;will-change:transform,opacity}
+#hdx .hxt i{width:26px;height:26px;border-radius:7px;display:grid;place-items:center;color:#c9cdd6;transition:background .12s,color .12s}
+#hdx .hxt i.on{background:#2447ff;color:#fff}
+#hdx .hxt svg{width:15px;height:15px;filter:none}
+@media (max-width:820px){#hdx .hxf em{font-size:9px;padding:3px 5px}#hdx .hxp span{font-size:10px;padding:4px 6px}}
